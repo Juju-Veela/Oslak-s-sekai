@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Make a Decision - Sekai</title>
+    <link rel="stylesheet" href="css/decision.css">
+</head>
+
+<body>
+    <div class="decision-container">
+
+        <header class="decision-header">
+            <a href="home.html" class="back-btn">‹ Volver</a>
+            <h1>Karar Ver (Make a decision)</h1>
+        </header>
+
+        <main class="decision-content">
+            <div class="decision-card">
+
+                <div id="decisionDisplay" class="decision-display hidden">
+                    <div class="image-wrapper" id="imageWrapper">
+                        <img src="assets/silencio.png" alt="Decision" id="emuImg" class="decision-img">
+                    </div>
+
+                    <div class="decision-box">
+                        <span class="decision-label">Karar (Decisión):</span>
+                        <p class="decision-text" id="decisionText"></p>
+                    </div>
+                </div>
+
+                <p id="startMessage" class="start-message">
+                    Ne yapacağınıza karar veremiyor musunuz? <br> (¿No sabes qué decidir? ¡Haz click abajo!)
+                </p>
+
+                <button class="next-btn" id="nextBtn">
+                    Make a decision
+                </button>
+
+            </div>
+        </main>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const opciones = [
+                "The probability of success is 99%. The 1% depends on whether you're tired.",
+                "Error 404: My processing says you should go drink water first.",
+                "The algorithms say yes, but Emu would tell you to stop making excuses.",
+                "Totally yes. Confirmed by the server.",
+                "This answer requires a VIP pass. Try again later.",
+                "Negative.",
+                "What were you thinking when you thought asking that was a good idea?",
+                "Ask yourself what Miku would say.",
+                "Whatever the first comment says.",
+                "I wasn't programmed to listen to that stupidity.",
+                "Not today, bro...",
+                "If you want, then do it.",
+                "First ask Emu.",
+            ];
+
+            const emuSilencioSrc = "assets/silencio.png";
+            const emuHablandoSrc = "assets/hablando.png";
+
+            let isFirstClick = true;
+            let silenceTimer = null;
+
+            const decisionDisplay = document.getElementById('decisionDisplay');
+            const startMessage = document.getElementById('startMessage');
+            const imageWrapper = document.getElementById('imageWrapper');
+            const emuImg = document.getElementById('emuImg');
+            const decisionText = document.getElementById('decisionText');
+            const nextBtn = document.getElementById('nextBtn');
+
+            function animateBounce(durationMs = 2500) {
+                emuImg.src = emuHablandoSrc;
+
+                imageWrapper.classList.remove('bounce');
+                void imageWrapper.offsetWidth;
+                imageWrapper.classList.add('bounce');
+
+                clearTimeout(silenceTimer);
+                silenceTimer = setTimeout(() => {
+                    emuImg.src = emuSilencioSrc;
+                }, durationMs);
+            }
+
+            nextBtn.addEventListener('click', () => {
+                const randomIndex = Math.floor(Math.random() * opciones.length);
+                const seleccion = opciones[randomIndex];
+
+                if (isFirstClick) {
+                    startMessage.classList.add('hidden');
+                    decisionDisplay.classList.remove('hidden');
+                    isFirstClick = false;
+                }
+
+                decisionText.textContent = seleccion;
+                nextBtn.textContent = "Make another decision 🎲";
+
+                animateBounce(2500);
+            });
+        });
+    </script>
+</body>
+
+</html>

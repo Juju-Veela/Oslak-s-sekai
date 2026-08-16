@@ -1,0 +1,152 @@
+:root {
+    --color-black: #050b10;
+    --color-celeste: #80ebd9;
+    --color-turquesa: #0affeb;
+    --color-tiffany-blue: #0abab5;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    user-select: none;
+}
+
+body {
+    background-color: var(--color-black);
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-black);
+    background-image: linear-gradient(rgba(5, 11, 16, 0.8), rgba(5, 11, 16, 0.85)), url('../assets/inicio.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.view-container {
+    width: 100%;
+    max-width: 600px;
+    height: 100vh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.view-header {
+    width: 100%;
+    text-align: center;
+    padding: 15px 0;
+    position: relative;
+    border-bottom: 2px solid var(--color-tiffany-blue);
+}
+
+.back-btn {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--color-turquesa);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    padding: 6px 12px;
+    border: 1px solid var(--color-tiffany-blue);
+    border-radius: 8px;
+    background: rgba(10, 186, 181, 0.1);
+}
+
+.view-header h1 {
+    color: var(--color-tiffany-blue);
+    font-size: 1.1rem;
+    text-shadow: 0 0 10px var(--color-turquesa);
+    padding: 0 60px;
+}
+
+.view-content {
+    width: 100%;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.thumb-grid {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    max-height: 75vh;
+    overflow-y: auto;
+    padding: 10px;
+}
+
+.thumb-card {
+    width: 85px;
+    height: 85px;
+    border: 2px solid var(--color-tiffany-blue);
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(10, 186, 181, 0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    background-color: var(--color-black);
+}
+
+.thumb-card:hover, .thumb-card:active {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px var(--color-turquesa);
+}
+
+.thumb-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.image-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(5, 11, 16, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    z-index: 1000;
+    cursor: pointer;
+    padding: 20px;
+}
+
+.image-modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-content-img {
+    max-width: 90%;
+    max-height: 80vh;
+    border: 3px solid var(--color-tiffany-blue);
+    border-radius: 16px;
+    box-shadow: 0 0 25px var(--color-turquesa);
+    object-fit: contain;
+    transform: scale(0.8);
+    transition: transform 0.3s ease;
+}
+
+.image-modal.active .modal-content-img {
+    transform: scale(1);
+}

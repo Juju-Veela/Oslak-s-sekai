@@ -1,0 +1,184 @@
+:root {
+    --color-black: #050b10;
+    --color-celeste: #80ebd9;
+    --color-turquesa: #0affeb;
+    --color-tiffany-blue: #0abab5;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    user-select: none;
+}
+
+body {
+    background-color: var(--color-black);
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(rgba(5, 11, 16, 0.8), rgba(5, 11, 16, 0.85)), url('../assets/razonfondo.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.razones-container {
+    width: 100%;
+    max-width: 600px;
+    height: 100vh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.razones-header {
+    width: 100%;
+    text-align: center;
+    padding: 15px 0;
+    position: relative;
+    border-bottom: 2px solid var(--color-tiffany-blue);
+}
+
+.back-btn {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--color-turquesa);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    padding: 6px 12px;
+    border: 1px solid var(--color-tiffany-blue);
+    border-radius: 8px;
+    background: rgba(10, 186, 181, 0.1);
+}
+
+.razones-header h1 {
+    color: var(--color-tiffany-blue);
+    font-size: 1rem;
+    text-shadow: 0 0 10px var(--color-turquesa);
+    padding: 0 50px;
+}
+
+.razones-content {
+    width: 100%;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.reason-card {
+    width: 100%;
+    background: rgba(10, 186, 181, 0.05);
+    border: 3px solid var(--color-tiffany-blue);
+    border-radius: 20px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;     
+    justify-content: center; 
+    text-align: center;      
+    box-shadow: 0 0 20px rgba(10, 186, 181, 0.25);
+}
+
+.start-message {
+    color: var(--color-celeste);
+    font-size: 1.1rem;
+    margin: 40px auto;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.reason-display {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.image-wrapper {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 3px solid var(--color-turquesa);
+    padding: 5px;
+    background-color: var(--color-black);
+    box-shadow: 0 0 15px var(--color-tiffany-blue);
+    margin: 0 auto 20px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.reason-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.bounce {
+    animation: jump 0.4s ease-in-out;
+}
+
+@keyframes jump {
+    0% { transform: translateY(0); }
+    40% { transform: translateY(-20px); }
+    100% { transform: translateY(0); }
+}
+
+/* Caja de Texto */
+.reason-box {
+    width: 100%;
+    min-height: 110px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.reason-number {
+    color: var(--color-turquesa);
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+    text-shadow: 0 0 8px var(--color-turquesa);
+}
+
+.reason-text {
+    color: #ffffff;
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+.next-btn {
+    width: 100%;
+    padding: 14px;
+    background: var(--color-tiffany-blue);
+    color: var(--color-black);
+    font-weight: bold;
+    font-size: 1rem;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 0 15px var(--color-turquesa);
+    transition: transform 0.1s ease, background-color 0.2s ease;
+}
+
+.next-btn:active {
+    transform: scale(0.97);
+    background-color: var(--color-turquesa);
+}

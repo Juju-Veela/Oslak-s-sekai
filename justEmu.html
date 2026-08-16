@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Who do you choose? - Sekai</title>
+    <link rel="stylesheet" href="css/justEmu.css">
+</head>
+<body>
+
+    <header class="emu-header" id="emuHeader"></header>
+
+    <main class="main-content" id="mainContent">
+        <h1 class="question-title">Who do u choose?</h1>
+
+        <div class="options-container">
+            <button class="choice-btn">M̵i̶k̸u̸  L/N</button>
+            <button class="choice-btn">M̵i̶k̸u̸  MMJ</button>
+            <button class="choice-btn">M̵i̶k̸u̸  VBS</button>
+            <button class="choice-btn">M̵i̶k̸u̸  WxS</button>
+            <button class="choice-btn">M̵i̶k̸u̸  N25</button>
+        </div>
+    </main>
+
+    <div id="passwordModal" class="modal-overlay hidden">
+        <div class="modal-card">
+            <h2>Just...?</h2>
+            <input type="password" id="passwordInput" placeholder="Ingresa la respuesta..." autocomplete="off">
+            <p id="errorMsg" class="error-msg hidden">W̷h̷o̷.̷.̷.̷ ̷T̷h̷e̷r̷e̷'̷s̷ ̷n̷o̷ ̷o̷n̷e̷ ̷h̷e̷r̷e̷ ̷n̷a̷m̷e̷d̷ ̷l̷i̷k̷e̷ ̷t̷h̷a̷t̷.̷.̷.̷</p>
+            <button id="submitPasswordBtn" class="modal-btn">OK</button>
+        </div>
+    </div>
+
+    <div id="cutsceneOverlay" class="cutscene-overlay hidden">
+        <div class="cinematic-frame">
+            <img id="cinematicImg" src="assets/DDLC/1.png" alt="Cinematic Stage">
+        </div>
+        <audio id="cinematicAudio" src="assets/DDLC/ddlc.mp3"></audio>
+    </div>
+
+    <div id="deletedAlert" class="deleted-alert hidden">
+        <div class="alert-box">
+            <span class="alert-icon">⚠️</span>
+            <p>The file was successfully sent to the trash</p>
+        </div>
+    </div>
+
+    <script src="js/justEmu.js"></script>
+</body>
+</html>

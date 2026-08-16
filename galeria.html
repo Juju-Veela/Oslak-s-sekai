@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Anı Galerisi - Sekai</title>
+    <link rel="stylesheet" href="css/galeria.css">
+</head>
+<body>
+    <div class="view-container">
+        <header class="view-header">
+            <a href="home.html" class="back-btn">‹ Volver</a>
+            <h1>Anı Galerisi (Galería de Recuerdos)</h1>
+        </header>
+
+        <main class="view-content">
+            <div class="thumb-grid">
+                <div class="thumb-card" onclick="openModal('assets/galeria/img.jpg')">
+                    <img src="assets/galeria/img.jpg" alt="Recuerdo 0">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img1.webp')">
+                    <img src="assets/galeria/img1.webp" alt="Recuerdo 1">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img2.jpg')">
+                    <img src="assets/galeria/img2.jpg" alt="Recuerdo 2">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img3.jpg')">
+                    <img src="assets/galeria/img3.jpg" alt="Recuerdo 3">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img4.jpg')">
+                    <img src="assets/galeria/img4.jpg" alt="Recuerdo 4">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img5.jpg')">
+                    <img src="assets/galeria/img5.jpg" alt="Recuerdo 5">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img6.jpg')">
+                    <img src="assets/galeria/img6.jpg" alt="Recuerdo 6">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img7.jpg')">
+                    <img src="assets/galeria/img7.jpg" alt="Recuerdo 7">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img8.jpg')">
+                    <img src="assets/galeria/img8.jpg" alt="Recuerdo 8">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img9.jpg')">
+                    <img src="assets/galeria/img9.jpg" alt="Recuerdo 9">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img10.jpg')">
+                    <img src="assets/galeria/img10.jpg" alt="Recuerdo 10">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img11.jpg')">
+                    <img src="assets/galeria/img11.jpg" alt="Recuerdo 11">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img12.jpg')">
+                    <img src="assets/galeria/img12.jpg" alt="Recuerdo 12">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img13.jpg')">
+                    <img src="assets/galeria/img13.jpg" alt="Recuerdo 13">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img14.jpg')">
+                    <img src="assets/galeria/img14.jpg" alt="Recuerdo 14">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img15.jpg')">
+                    <img src="assets/galeria/img15.jpg" alt="Recuerdo 15">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img16.jpg')">
+                    <img src="assets/galeria/img16.jpg" alt="Recuerdo 16">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img17.jpg')">
+                    <img src="assets/galeria/img17.jpg" alt="Recuerdo 17">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img18.jpg')">
+                    <img src="assets/galeria/img18.jpg" alt="Recuerdo 18">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img19.jpg')">
+                    <img src="assets/galeria/img19.jpg" alt="Recuerdo 19">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img20.jpeg')">
+                    <img src="assets/galeria/img20.jpeg" alt="Recuerdo 20">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img21.jpg')">
+                    <img src="assets/galeria/img21.jpg" alt="Recuerdo 21">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img22.jpg')">
+                    <img src="assets/galeria/img22.jpg" alt="Recuerdo 22">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img23.jpg')">
+                    <img src="assets/galeria/img23.jpg" alt="Recuerdo 23">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img24.jpg')">
+                    <img src="assets/galeria/img24.jpg" alt="Recuerdo 24">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img25.jpg')">
+                    <img src="assets/galeria/img25.jpg" alt="Recuerdo 25">
+                </div>
+                <div class="thumb-card" onclick="openModal('assets/galeria/img26.jpg')">
+                    <img src="assets/galeria/img26.jpg" alt="Recuerdo 26">
+                </div>  
+            </div>
+        </main>
+    </div>
+
+    <div id="imageModal" class="image-modal" onclick="closeModal()">
+        <img id="modalImg" class="modal-content-img" src="" alt="Foto en tamaño completo">
+    </div>
+
+    <script>
+        function openModal(imageSrc) {
+            const modal = document.getElementById('imageModal');
+            const modalImg = document.getElementById('modalImg');
+            modalImg.src = imageSrc;
+            modal.classList.add('active');
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('imageModal');
+            modal.classList.remove('active');
+        }
+    </script>
+</body>
+</html>

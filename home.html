@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Sekai</title>
+    <link rel="stylesheet" href="css/home.css">
+</head>
+
+<body>
+    <div class="home-container">
+
+        <header class="home-header">
+            <h1>Oslak's SEKAI <3 </h1>
+                    <p class="subtitle">Bir sonraki işleminizi seçin (elige tu próxima acción)</p>
+        </header>
+
+        <main class="home-content">
+            <section class="cards-section">
+                <h2 class="section-title"> Ana işlevler: (funciones principales) </h2>
+                <div class="cards-grid">
+
+                    <a href="galeria.html" class="card card-free">
+                        <div class="card-icon">ღ</div>
+                        <div class="card-info">
+                            <h3>Anı Galerisi: (Galería de Recuerdos)</h3>
+                            <p>çok özel anılar (Fotos muy especiales)</p>
+                        </div>
+                    </a>
+
+                    <a href="familia.html" class="card card-free">
+                        <div class="card-icon">𝄞✬</div>
+                        <div class="card-info">
+                            <h3>Oslak & Emu's family</h3>
+                            <p>(The family)</p>
+                        </div>
+                    </a>
+
+                    <a href="presentacion.html" class="card card-free">
+                        <div class="card-icon">❧</div>
+                        <div class="card-info">
+                            <h3>Seni neden seçtim: (Por qué te elegí)</h3>
+                            <p>Sunum (Presentación)</p>
+                        </div>
+                    </a>
+
+                    <a href="razones.html" class="card card-free">
+                        <div class="card-icon">•ू♡</div>
+                        <div class="card-info">
+                            <h3>Seni sevmemin 50 nedeni: (50 razones por las que te amo)</h3>
+                            <p>Çok uzun bir liste... (es una lista muy larga...)</p>
+                        </div>
+                    </a>
+
+                    <a href="decision.html" class="card card-free">
+                        <div class="card-icon">✴︎</div>
+                        <div class="card-info">
+                            <h3>Decisiones</h3>
+                            <p>karar vermede yardımcı olur (Ayuda en la toma de decisiones)</p>
+                        </div>
+                    </a>
+
+                    <a href="justEmu.html" class="card card-free">
+                        <div class="card-icon">౨ৎ</div>
+                        <div class="card-info">
+                            <h3>Just Emu.</h3>
+                            <p>Wait, what happened to M̵i̶k̸u̸ ?
+                        </div>
+                    </a>
+
+                </div>
+            </section>
+            <section class="cards-section">
+                <h2 class="section-title">El Konulan İşlevler: (funciones confiscadas)</h2>
+                <div class="cards-grid">
+
+                    <div class="card card-locked" onclick="openPasswordModal('historia.html')">
+                        <div class="lock-badge">🔒</div>
+                        <div class="card-icon">*ੈ✩˚</div>
+                        <div class="card-info">
+                            <h3>Hikayemiz: (Nuestra historia)</h3>
+                            <p>Emu-senpai'nin Bakış Açısı (Punto de vista de Emu-senpai)</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+    <div class="modal-overlay" id="passwordModal">
+        <div class="modal-card">
+            <div class="modal-icon">🔒</div>
+            <h3>Korumalı Alan (Área Protegida)</h3>
+            <p>Bu Sekai'nin kilidini açmak için şifreyi girin: (Ingresa la contraseña para desbloquear este Sekai:)</p>
+
+            <input type="password" id="passwordInput" placeholder="..." autocomplete="off">
+            <p class="error-msg" id="errorMsg">❌</p>
+
+            <div class="modal-buttons">
+                <button class="btn btn-cancel" onclick="closePasswordModal()">İptal (Cancelar)</button>
+                <button class="btn btn-confirm" onclick="verifyPassword()">Giriş (Ingresar)</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/home.js"></script>
+</body>
+
+</html>
